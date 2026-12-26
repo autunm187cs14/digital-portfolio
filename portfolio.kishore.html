@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Kishore S | Java Backend Developer</title>
+<style>
+  * { margin:0; padding:0; box-sizing:border-box; }
+  html { scroll-behavior:smooth; }
+  body { font-family:"Inter",system-ui,"Segoe UI",sans-serif; background:#070b14; color:#cbd5e1; line-height:1.7;
+    background-image:radial-gradient(circle at 15% 0%,rgba(45,212,191,.16),transparent 40%),radial-gradient(circle at 90% 25%,rgba(129,140,248,.16),transparent 40%); }
+  h1,h2,h3 { color:#f8fafc; line-height:1.25; }
+  nav { position:sticky; top:0; z-index:5; background:rgba(7,11,20,.82); backdrop-filter:blur(12px); border-bottom:1px solid #1e293b; padding:14px; display:flex; flex-wrap:wrap; justify-content:center; gap:6px 24px; font-size:.95rem; }
+  nav a { color:#94a3b8; text-decoration:none; } nav a:hover { color:#2dd4bf; }
+  header { max-width:1000px; margin:auto; padding:80px 20px 40px; display:flex; flex-wrap:wrap-reverse; align-items:center; justify-content:space-between; gap:40px; }
+  .intro { flex:1 1 320px; }
+  header h1 { font-size:clamp(2.6rem,8vw,4.5rem); font-weight:800; }
+  .role { font-size:1.4rem; font-weight:700; background:linear-gradient(90deg,#2dd4bf,#818cf8); -webkit-background-clip:text; background-clip:text; color:transparent; margin:6px 0 12px; }
+  .badge { display:inline-block; border:1px solid #2dd4bf55; color:#5eead4; border-radius:30px; padding:3px 14px; font-size:.85rem; margin-bottom:14px; }
+  .photo { width:230px; height:230px; margin:auto; border-radius:50%; padding:5px; background:linear-gradient(135deg,#2dd4bf,#818cf8); box-shadow:0 0 60px rgba(45,212,191,.3); }
+  .photo div { width:100%; height:100%; border-radius:50%; background:#0f172a; overflow:hidden; display:grid; place-items:center; font-size:3.5rem; font-weight:800; color:#2dd4bf; position:relative; }
+  .photo img { position:absolute; width:100%; height:100%; object-fit:cover; }
+  .btn { display:inline-block; margin:18px 8px 0 0; padding:11px 24px; border-radius:10px; border:1px solid #334155; color:#f8fafc; text-decoration:none; font-weight:600; transition:.25s; }
+  .btn:hover { transform:translateY(-3px); border-color:#2dd4bf; }
+  .btn.main { background:linear-gradient(90deg,#2dd4bf,#818cf8); border-color:transparent; color:#070b14; }
+  .stats { max-width:960px; margin:auto; padding:0 20px; display:grid; grid-template-columns:repeat(auto-fit,minmax(150px,1fr)); gap:14px; text-align:center; }
+  .stats b { display:block; font-size:2rem; color:#2dd4bf; }
+  section { max-width:1000px; margin:auto; padding:70px 20px 0; scroll-margin-top:50px; }
+  h2 { font-size:1.9rem; margin-bottom:24px; }
+  h2::after { content:""; display:block; width:56px; height:4px; border-radius:4px; margin-top:8px; background:linear-gradient(90deg,#2dd4bf,#818cf8); }
+  .grid { display:grid; grid-template-columns:repeat(auto-fit,minmax(270px,1fr)); gap:20px; }
+  .card { background:rgba(30,41,59,.45); border:1px solid #1e293b; border-radius:16px; padding:24px; transition:.3s; }
+  .card:hover { transform:translateY(-6px); border-color:#2dd4bf88; box-shadow:0 14px 34px rgba(0,0,0,.4); }
+  .card h3 { margin-bottom:8px; font-size:1.15rem; }
+  .tag { color:#5eead4; font-size:.85rem; font-weight:600; margin-bottom:10px; }
+  .timeline { border-left:2px solid #1e293b; padding-left:22px; display:grid; gap:20px; }
+  .timeline .card { position:relative; }
+  .timeline .card::before { content:""; position:absolute; left:-30px; top:30px; width:14px; height:14px; border-radius:50%; background:#2dd4bf; }
+  ul { padding-left:18px; }
+  a { color:#5eead4; overflow-wrap:anywhere; }
+  footer { text-align:center; padding:30px; margin-top:70px; border-top:1px solid #1e293b; color:#64748b; }
+  @keyframes up { from { opacity:0; transform:translateY(24px); } }
+  header, .stats { animation:up .8s ease both; }
+  @supports (animation-timeline:view()) { section .card { animation:up linear backwards; animation-timeline:view(); animation-range:entry 0% entry 60%; } }
+  @media (prefers-reduced-motion:reduce) { * { animation:none!important; transition:none!important; } html { scroll-behavior:auto; } }
+</style>
+</head>
+<body>
+
+<nav>
+  <a href="#about">About</a>
+  <a href="#skills">Skills</a>
+  <a href="#projects">Projects</a>
+  <a href="#experience">Experience</a>
+  <a href="#education">Education</a>
+  <a href="#contact">Contact</a>
+</nav>
+
+<header>
+  <div class="intro">
+    <span class="badge">● Open to Java Developer roles</span>
+    <h1>Kishore S</h1>
+    <p class="role">Java Backend Developer</p>
+    <p>I build secure, scalable applications with Java, Spring Boot and Spring AI.</p>
+    <a class="btn main" href="Kishore_S_Resume.pdf" download>Download Resume</a>
+    <a class="btn" href="#projects">View Projects</a>
+    <a class="btn" href="https://github.com/autunm187cs14">GitHub</a>
+  </div>
+  <div class="photo"><div>KS<img src="photo7.jpg" alt="Kishore S" onerror="this.remove()"></div></div>
+</header>
+
+<div class="stats">
+  <div class="card"><b>3</b>Spring Boot apps</div>
+  <div class="card"><b>4</b>Member team led</div>
+  <div class="card"><b>5</b>Certifications</div>
+</div>
+
+<section id="about">
+  <h2>About Me</h2>
+  <p>I am an aspiring Java Backend Developer with strong Core Java and Spring Boot skills. I have built booking, chat and AI-powered expense tracking applications, all containerised with Docker. I use AI-assisted development to prototype faster, and I review and test all generated code. I am looking for a Java Developer role.</p>
+</section>
+
+<section id="skills">
+  <h2>Skills</h2>
+  <div class="grid">
+    <div class="card"><h3>Core Java</h3><p>Java 8, OOP, Collections, Exception Handling, JDBC, Multithreading</p></div>
+    <div class="card"><h3>Frameworks</h3><p>Spring Boot, Spring MVC, Spring Data JPA, Hibernate, Spring Security (JWT, BCrypt), Spring AI, Microservices</p></div>
+    <div class="card"><h3>Backend</h3><p>REST API design, Layered Architecture, DTOs, Validation, Global Exception Handling, WebSocket (STOMP, SockJS)</p></div>
+    <div class="card"><h3>Languages</h3><p>Java, SQL, JavaScript, Python, HTML5, CSS3</p></div>
+    <div class="card"><h3>Tools and DevOps</h3><p>MySQL, Docker, Docker Compose, Maven, Git, GitHub, Postman, Swagger, JUnit, IntelliJ IDEA, VS Code</p></div>
+    <div class="card"><h3>AI and Cloud</h3><p>Generative AI, Machine Learning, Prompt Engineering, IBM Cloud, ServiceNow</p></div>
+  </div>
+</section>
+
+<section id="projects">
+  <h2>Projects</h2>
+  <div class="grid">
+    <div class="card">
+      <h3>Hotel Booking Application</h3>
+      <p class="tag">Spring Boot · Spring Security · JPA · MySQL · Docker</p>
+      <p>Room search, availability checks, reservation and cancellation through REST endpoints, with a layered design and input validation.</p>
+    </div>
+    <div class="card">
+      <h3>Real-Time Chat Application</h3>
+      <p class="tag">Spring Boot · WebSocket · JavaScript · MySQL · Docker</p>
+      <p>Instant one-to-one and group messaging with stored message history and a responsive chat interface.</p>
+    </div>
+    <div class="card">
+      <h3>AI-Powered Expense Tracker</h3>
+      <p class="tag">Spring Boot · Spring AI · MySQL · Docker</p>
+      <p>Records and summarises spending, auto-categorises expenses with an LLM and generates spending insights.</p>
+    </div>
+  </div>
+</section>
+
+<section id="experience">
+  <h2>Experience</h2>
+  <div class="timeline">
+    <div class="card">
+      <h3>Project Lead / Developer</h3>
+      <p class="tag">Sriram College of Arts &amp; Science · Jun 2023 – Dec 2023</p>
+      <ul>
+        <li>Led an AI-based cloud security monitoring system on IBM Cloud.</li>
+        <li>Compared Isolation Forest, SVM and K-Means models.</li>
+        <li>Reduced false-positive alerts by about 20%.</li>
+      </ul>
+    </div>
+    <div class="card">
+      <h3>Project Intern / Team Lead</h3>
+      <p class="tag">ServiceNow Academic Initiative · Jan 2024 – Apr 2024</p>
+      <ul>
+        <li>Led a 4-member team to build an Education Organisation Management System.</li>
+        <li>Configured 10+ custom tables, business rules and role-based access.</li>
+        <li>Reduced manual processing effort by about 30%.</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<section id="education">
+  <h2>Education and Certifications</h2>
+  <div class="grid">
+    <div class="card">
+      <h3>B.Sc. Computer Science</h3>
+      <p class="tag">2023 – 2026 · 74%</p>
+      <p>Sriram College of Arts &amp; Science, Avadi, Tamil Nadu</p>
+    </div>
+    <div class="card">
+      <h3>Certifications</h3>
+      <ul>
+        <li>Introduction to Generative AI, Google</li>
+        <li>Foundation of Coding in Java, Wadhwani Foundation</li>
+        <li>Frontend Web Dev &amp; Cloud (TNSDC), IBM SkillBuild</li>
+        <li>Work Productivity Tools, IBM SkillBuild</li>
+        <li>Critical Soft Skills, EduNet Foundation</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<section id="contact">
+  <h2>Contact</h2>
+  <div class="card">
+    <p>Email: <a href="mailto:kishoreruok@gmail.com">kishoreruok@gmail.com</a></p>
+    <p>LinkedIn: <a href="https://www.linkedin.com/in/kishore-s">linkedin.com/in/kishore-s</a></p>
+    <p>GitHub: <a href="https://github.com/autunm187cs14">github.com/autunm187cs14</a></p>
+    <p>Location: Avadi, Tamil Nadu</p>
+  </div>
+</section>
+
+<footer>© 2026 Kishore S</footer>
+</body>
+</html>
